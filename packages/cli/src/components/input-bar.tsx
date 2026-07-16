@@ -1,4 +1,4 @@
-import { KeyBinding } from "@opentui/core";
+import type { KeyBinding } from "@opentui/core";
 import { StatusBar } from "./status-bar";
 
 type Props = {
